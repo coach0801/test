@@ -9,14 +9,13 @@
   "hosting": {
     "public": "out",
     "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
-    "predeploy": [
-      "npm install",
-      "npx next build"
-    ],
     "rewrites": [
       {
         "source": "/api/pagalo/**",
-        "function": "pagaloPayment"
+        "function": {
+          "functionId": "pagaloPayment",
+          "region": "us-central1"
+        }
       },
       {
         "source": "**",
@@ -26,9 +25,6 @@
   },
   "functions": {
     "source": "functions",
-    "runtime": "nodejs22",
-    "predeploy": [
-      "npm --prefix \"$RESOURCE_DIR\" install"
-    ]
+    "runtime": "nodejs20"
   }
 }
