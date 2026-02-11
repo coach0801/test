@@ -1,0 +1,65 @@
+
+{
+  "entities": {
+    "Vendor": {
+      "title": "Vendor",
+      "type": "object",
+      "description": "Represents the business/company entity.",
+      "properties": {
+        "id": { "type": "string" },
+        "ownerId": { "type": "string", "description": "The Firebase Auth UID of the owner." },
+        "name": { "type": "string" },
+        "description": { "type": "string" },
+        "logoUrl": { "type": "string", "format": "uri" }
+      },
+      "required": ["id", "ownerId", "name"]
+    },
+    "Branch": {
+      "title": "Branch",
+      "type": "object",
+      "description": "Represents a specific physical location of a vendor.",
+      "properties": {
+        "id": { "type": "string" },
+        "vendorId": { "type": "string" },
+        "name": { "type": "string", "description": "Name of the branch (e.g., 'Sucursal Centro')" },
+        "address": { "type": "string" },
+        "phone": { "type": "string" },
+        "isOpen": { "type": "boolean" }
+      },
+      "required": ["id", "vendorId", "name"]
+    },
+    "MenuItem": {
+      "title": "MenuItem",
+      "type": "object",
+      "description": "Product belonging to a specific branch.",
+      "properties": {
+        "id": { "type": "string" },
+        "branchId": { "type": "string" },
+        "name": { "type": "string" },
+        "description": { "type": "string" },
+        "price": { "type": "number" },
+        "category": { "type": "string" },
+        "status": { "type": "string", "enum": ["Active", "Out of Stock"] },
+        "imageUrl": { "type": "string", "format": "uri" }
+      },
+      "required": ["id", "branchId", "name", "price"]
+    }
+  },
+  "auth": {
+    "providers": ["password", "google.com"]
+  },
+  "firestore": {
+    "/vendors/{vendorId}": {
+      "schema": "#/backend/entities/Vendor",
+      "description": "Vendor company profiles."
+    },
+    "/vendors/{vendorId}/branches/{branchId}": {
+      "schema": "#/backend/entities/Branch",
+      "description": "Branches for each vendor."
+    },
+    "/vendors/{vendorId}/branches/{branchId}/menuItems/{menuItemId}": {
+      "schema": "#/backend/entities/MenuItem",
+      "description": "Menu items segmented by branch."
+    }
+  }
+}

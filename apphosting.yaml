@@ -1,0 +1,30 @@
+# Settings to manage and configure a Firebase App Hosting backend.
+# https://firebase.google.com/docs/app-hosting/configure
+
+runConfig:
+  runtime: nodejs22
+  concurrency: 100
+  maxInstances: 2
+
+env:
+  # Pagalo Payment Gateway
+  - variable: PAGALO_IDEN_EMPRESA
+    secret: PAGALO_IDEN_EMPRESA
+  - variable: PAGALO_TOKEN
+    secret: PAGALO_TOKEN
+  - variable: PAGALO_KEY_PUBLIC
+    secret: PAGALO_KEY_PUBLIC
+  - variable: PAGALO_KEY_SECRET
+    secret: PAGALO_KEY_SECRET
+
+  # Firebase Admin SDK
+  - variable: FIREBASE_PROJECT_ID
+    value: studio-2197856989-604f5
+  - variable: FIREBASE_CLIENT_EMAIL
+    secret: FIREBASE_CLIENT_EMAIL
+  - variable: FIREBASE_PRIVATE_KEY
+    secret: FIREBASE_PRIVATE_KEY
+
+  # Gemini AI
+  - variable: GEMINI_API_KEY
+    secret: GEMINI_API_KEY

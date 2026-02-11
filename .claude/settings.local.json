@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npx next build:*)",
+      "WebFetch(domain:docs.pagalo.co)",
+      "WebFetch(domain:pagalo.gt)",
+      "WebFetch(domain:github.com)",
+      "Bash(gh search:*)",
+      "WebFetch(domain:plugins.svn.wordpress.org)",
+      "WebFetch(domain:coders.club.gt)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:plugins.trac.wordpress.org)",
+      "WebFetch(domain:potrivit.com)"
+    ]
+  }
+}

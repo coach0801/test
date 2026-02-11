@@ -1,0 +1,34 @@
+{
+  "placeholderImages": [
+    {
+      "id": "taco-main",
+      "description": "Delicious street tacos with lime",
+      "imageUrl": "https://picsum.photos/seed/street-tacos/600/400",
+      "imageHint": "street tacos"
+    },
+    {
+      "id": "elote-corn",
+      "description": "Mexican street corn with chili",
+      "imageUrl": "https://picsum.photos/seed/elote/600/400",
+      "imageHint": "mexican elote"
+    },
+    {
+      "id": "churros-warm",
+      "description": "Fresh churros with chocolate",
+      "imageUrl": "https://picsum.photos/seed/churros/600/400",
+      "imageHint": "fresh churros"
+    },
+    {
+      "id": "agua-fresca",
+      "description": "Refreshing fruit water jars",
+      "imageUrl": "https://picsum.photos/seed/aguafresca/600/400",
+      "imageHint": "agua fresca"
+    },
+    {
+      "id": "vendor-stall",
+      "description": "A classic informal food stall",
+      "imageUrl": "https://picsum.photos/seed/foodstall/800/600",
+      "imageHint": "food stall"
+    }
+  ]
+}
